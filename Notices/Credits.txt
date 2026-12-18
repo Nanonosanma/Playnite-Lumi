@@ -1,0 +1,12 @@
+This software is based in part on the work of the Independent JPEG Group.
+
+Lumi uses two independent, locally invoked Windows programs. Engine binaries and weights are unmodified.
+Waifu2x NCNN Vulkan (nihui, 20250915) https://github.com/nihui/waifu2x-ncnn-vulkan/releases/tag/20250915
+  SHA256 7425be94b94e4c8f37a1e433ac0e0100c43790e2c37418f4b65d8235adfbdc87
+  Waifu2x models, nagadomi https://github.com/nagadomi/waifu2x
+Real-ESRGAN NCNN Vulkan (Xintao Wang, 20220424) https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0
+  SHA256 abc02804e17982a3be33675e4d471e91ea374e65b70167abc09e31acb412802d
+  CLI license: https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan/releases/tag/v0.2.0
+  Real-ESRGAN weights, Xintao Wang et al., Real-ESRGAN: Training Real-World Blind Super-Resolution with Pure Synthetic Data, ICCVW 2021.
+NCNN: https://github.com/Tencent/ncnn ; OpenMP runtime vcomp140.dll: Microsoft Corporation.
+Further copyright, attribution and license notices can be found alongside this file.
